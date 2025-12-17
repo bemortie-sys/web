@@ -1,0 +1,134 @@
+/* style.css */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f9;
+  display: flex;
+}
+
+/* Sidebar Navigation */
+.sidebar {
+  width: 260px;
+  background-color: #1e293b; /* Dark Blue */
+  color: white;
+  height: 100vh;
+  position: fixed;
+  padding-top: 20px;
+  box-sizing: border-box;
+}
+
+.sidebar .logo {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 0 10px;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  margin: 0;
+  color: #fff;
+}
+
+.sidebar a {
+  display: block;
+  padding: 15px 25px;
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: 0.3s;
+  border-left: 5px solid transparent;
+}
+
+.sidebar a:hover, .sidebar a.active {
+  background-color: #334155;
+  border-left-color: #3b82f6;
+  color: white;
+}
+
+/* Main Content Area */
+.main {
+  margin-left: 260px;
+  padding: 40px;
+  width: 100%;
+}
+
+.section {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  max-width: 1000px;
+  margin: 0 auto; /* Center the box */
+  text-align: center;
+}
+
+/* Dashboard Cards */
+.cards-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.card {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card h3 { margin: 0; font-size: 14px; opacity: 0.9; }
+.card p { font-size: 40px; font-weight: bold; margin: 10px 0 0; }
+
+/* Forms */
+.form-box input, .form-box select {
+  width: 80%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Buttons */
+button {
+  padding: 12px 24px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+button:hover { background-color: #1d4ed8; }
+
+.delete-btn { background-color: #ef4444; padding: 5px 10px; font-size: 14px;}
+.delete-btn:hover { background-color: #dc2626; }
+
+/* Tables - Centered */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #e2e8f0;
+  padding: 12px;
+  text-align: center;
+}
+
+th { background-color: #f1f5f9; color: #333; font-weight: bold; }
+tr:nth-child(even) { background-color: #f8fafc; }
+
+/* Print Mode */
+@media print {
+  .sidebar, .no-print { display: none; }
+  .main { margin: 0; padding: 0; }
+  .section { box-shadow: none; }
+}
